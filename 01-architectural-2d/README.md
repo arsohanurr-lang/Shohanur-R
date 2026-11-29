@@ -34,7 +34,6 @@ This portfolio section presents my 2D architectural drafting and land-planning w
 **AutoCAD** | Adobe Photoshop | Adobe Illustrator
 
 ## How Each Project Will Be Presented
-
 Each published project will include, where available:
 - A clear, high-resolution drawing preview
 - Project type and scope
@@ -43,12 +42,12 @@ Each published project will include, where available:
 - Deliverable format (DWG, PDF, or image), where sharing is permitted
 
 ## Portfolio Quality Standard
-
 I prioritize legibility, drawing hierarchy, consistent annotation, clean linework, and professional sheet presentation. I will not publish low-resolution, misleading, AI-generated, or unverified visuals as examples of my drafting work.
 
 ## Contact
 - [LinkedIn](https://www.linkedin.com/in/shohanur-rahaman-0a6218251/)
 - [Fiverr](https://www.fiverr.com/sohan_arch)
+- [Upwork Freelancer Profile](https://www.upwork.com/freelancers/~018cc63e2f7a297baf)
 - [Upwork Project Catalog](https://www.upwork.com/services/product/design-land-development-lot-subdivision-site-plan-master-plan-drawings-plot-plan-1985025026086144986)
 
 For remote drafting roles or project inquiries, please contact me through one of the links above.
