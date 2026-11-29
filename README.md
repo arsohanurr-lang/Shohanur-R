@@ -41,7 +41,6 @@ Open to remote CAD drafting roles, freelance assignments, contract work, and lon
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shohanur-rahaman-0a6218251/)
 - **Fiverr:** [View my Fiverr profile](https://www.fiverr.com/sohan_arch)
 - **Upwork Freelancer Profile:** [View my Upwork profile](https://www.upwork.com/freelancers/~018cc63e2f7a297baf)
-- **Upwork Project Catalog:** [Site plan and land-development service](https://www.upwork.com/services/product/design-land-development-lot-subdivision-site-plan-master-plan-drawings-plot-plan-1985025026086144986)
 
 For project inquiries, please message me through LinkedIn, Fiverr, or Upwork.
 
