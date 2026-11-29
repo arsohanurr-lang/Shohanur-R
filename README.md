@@ -1,58 +1,54 @@
 # Shohanur Rahaman
-### Architect | Architectural CAD Drafter | 2D & 3D Visualization
+### Architectural CAD Drafter | Site Plan & Land Development Designer
 
-I am an Architect and freelance CAD professional focused on clear, accurate architectural drawings and visual presentations. I work on architectural drafting, site planning, 3D modeling, photorealistic rendering, and architectural animation.
+I prepare clear, organized architectural 2D drawings and site-planning layouts for architects, developers, planners, and real-estate professionals.
 
-I bring 8 years of overall experience and have been working with clients through Fiverr and Upwork since 2024.
+**8 years of overall professional experience** | Freelance projects through Fiverr and Upwork since 2024 | Based in Bangladesh | Available for worldwide remote projects.
 
-## Portfolio
+## Core 2D Services
 
-This repository is being organized into four areas. Project files and previews will be added as they are prepared.
+- Architectural 2D drafting and drawing documentation
+- Site plan and plot layout drafting
+- Subdivision and lot layout plans
+- Land development plan drafting
+- Existing-site and proposed-layout drawings
+- Drawing cleanup, annotation, dimensioning, and presentation sheets
 
-| Area | Work |
-|---|---|
-| [Architectural 2D](./01-architectural-2d/) | Floor plans, elevations, sections, site plans, and detail drawings |
-| [3D Modeling](./02-3d-modeling/) | Architectural models and 3D scenes |
-| [Rendering](./03-rendering/) | Interior and exterior visualization, material and lighting studies |
-| [Animation](./04-animation/) | Architectural walkthroughs and presentation animations |
+## Selected 2D Portfolio
 
-## Software & Skills
+My current portfolio focus is architectural site planning, subdivision layouts, plot plans, and land-development drawings.
 
-- **CAD & Drafting:** AutoCAD
-- **3D Modeling:** SketchUp, 3ds Max
-- **Rendering & Visualization:** Lumion, V-Ray
-- **Graphics & Presentation:** Adobe Photoshop, Illustrator
-- **Video Editing:** Adobe Premiere Pro
+**[View the Architectural 2D Portfolio](./01-architectural-2d/)**
 
-## Professional Focus
+Only selected, genuine work samples will be presented here. I do not use generated or placeholder drawings as client work. Image previews and downloadable drawing samples will be added after final quality and sharing-permission checks.
 
-- Architectural 2D drafting
-- Site plans and land development drawings
-- Plot and lot subdivision plans
-- Architectural 3D modeling
-- Interior and exterior rendering
-- Architectural walkthrough and animation
+## Software
 
-## Experience & Education
+- **CAD:** AutoCAD
+- **3D & Visualization:** SketchUp, Autodesk 3ds Max, Lumion, V-Ray
+- **Presentation:** Adobe Photoshop, Adobe Illustrator
+- **Video:** Adobe Premiere Pro
 
-- Architect / CAD drafting professional
-- 8 years of overall experience
-- Freelance work on Fiverr and Upwork since 2024
-- Diploma in Architecture, Bangladesh Polytechnic Institute (2016)
+## Professional Background
+
+- Diploma in Architecture, Bangladesh Polytechnic Institute, 2016
 - Member, Institution of Diploma Engineers, Bangladesh (IDEB)
+- 8 years of overall experience in architectural design and CAD drafting
+- Freelance work through Fiverr and Upwork since 2024
 
-## Connect
+## Other Capabilities
 
-- **LinkedIn:** [linkedin.com/in/shohanur-rahaman-0a6218251](https://www.linkedin.com/in/shohanur-rahaman-0a6218251/)
-- **Fiverr:** [fiverr.com/sohan_arch](https://www.fiverr.com/sohan_arch)
-- **Upwork:** [View my Upwork profile and services](https://www.upwork.com/services/product/design-land-development-lot-subdivision-site-plan-master-plan-drawings-plot-plan-1985025026086144986)
+Architectural 3D modeling, rendering, and walkthrough animation are additional services. These will have separate portfolio sections when selected original samples are ready.
 
-## For Recruiters & Clients
+## Work With Me
 
-I am interested in remote opportunities and freelance projects involving architectural CAD drafting, site planning, 3D modeling, rendering, and architectural animation.
+Open to remote CAD drafting roles, freelance assignments, contract work, and long-term collaboration.
 
-Please contact me through LinkedIn, Fiverr, or Upwork to discuss a project or remote role.
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shohanur-rahaman-0a6218251/)
+- **Fiverr:** [View my Fiverr profile](https://www.fiverr.com/sohan_arch)
+- **Upwork Project:** [Site plan and land-development service](https://www.upwork.com/services/product/design-land-development-lot-subdivision-site-plan-master-plan-drawings-plot-plan-1985025026086144986)
+
+For project inquiries, please message me through LinkedIn, Fiverr, or Upwork.
 
 ---
-
-*Portfolio files and project-specific details will be added as work samples are uploaded. All displayed work will represent actual project samples.*
+*This portfolio is being curated. Project images and files will be published only after checking drawing quality, authenticity, and sharing permissions.*
